@@ -4,6 +4,22 @@ Prometheus.Prometheus Release Notes
 
 .. contents:: Topics
 
+v0.31.0
+=======
+
+v0.30.3
+=======
+
+v0.30.2
+=======
+
+Bugfixes
+--------
+
+- fix(_common): replace deprecated vars dictionary access (https://github.com/prometheus-community/ansible/pull/869)
+- fix(prometheus): use ansible_facts for fqdn (https://github.com/prometheus-community/ansible/pull/870)
+- fix: Update molecule driver schema (https://github.com/prometheus-community/ansible/pull/871)
+
 v0.30.1
 =======
 

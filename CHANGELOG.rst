@@ -4,6 +4,12 @@ Prometheus.Prometheus Release Notes
 
 .. contents:: Topics
 
+v0.31.0
+=======
+
+v0.30.3
+=======
+
 v0.30.2
 =======
 
